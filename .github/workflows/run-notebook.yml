@@ -1,0 +1,101 @@
+name: Run Santa 2026 Notebook
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'santa-2026-arithmetic-program-optimization-engin (6).ipynb'
+      - 'scripts/run_notebook.py'
+      - '.github/workflows/run-notebook.yml'
+  workflow_dispatch:
+    inputs:
+      run_mode:
+        description: 'Run mode (smoke_20, single_1, full_1000)'
+        required: true
+        default: 'smoke_20'
+        type: choice
+        options:
+          - smoke_20
+          - single_1
+          - full_1000
+      target_pid:
+        description: 'Optional puzzle ID for single_1 (e.g. practice_0191 or scored_0001)'
+        required: false
+        default: ''
+        type: string
+      exp_mode:
+        description: 'Experiment mode (A_B_C_D_E or E_ONLY)'
+        required: false
+        default: 'A_B_C_D_E'
+        type: choice
+        options:
+          - A_B_C_D_E
+          - E_ONLY
+      puzzles_csv:
+        description: 'Dataset path'
+        required: false
+        default: 'data/puzzles.csv'
+        type: string
+      submit_to_kaggle:
+        description: 'Submit verified submission.csv to Kaggle (requires full_1000 + KAGGLE_API_TOKEN secret)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: santa-notebook-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run-notebook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Verify g++ and install Python dependencies
+        run: |
+          g++ --version
+          python -m pip install --upgrade pip
+          python -m pip install numpy pandas scipy ortools matplotlib kaggle
+
+      - name: Execute Santa 2026 Notebook
+        run: |
+          RUN_MODE="${{ inputs.run_mode || 'smoke_20' }}"
+          EXP_MODE="${{ inputs.exp_mode || 'A_B_C_D_E' }}"
+          PUZZLES_CSV="${{ inputs.puzzles_csv || 'data/puzzles.csv' }}"
+          TARGET_PID="${{ inputs.target_pid }}"
+          CMD=(python scripts/run_notebook.py --run-mode "$RUN_MODE" --exp-mode "$EXP_MODE" --puzzles-csv "$PUZZLES_CSV")
+          if [ -n "$TARGET_PID" ]; then
+            CMD+=(--target-pid "$TARGET_PID")
+          fi
+          "${CMD[@]}"
+
+      - name: Submit verified submission to Kaggle
+        if: inputs.submit_to_kaggle == true && inputs.run_mode == 'full_1000'
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          if [ -z "$KAGGLE_API_TOKEN" ]; then
+            echo "::error::KAGGLE_API_TOKEN secret is not set in GitHub repository secrets."
+            exit 1
+          fi
+          kaggle competitions submit santa-2026 -f experiments/notebook_out/submission.csv -m "Santa 2026 verified notebook submission" --wait
+
+      - name: Upload verified notebook outputs and submission
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: santa-notebook-output
+          path: |
+            experiments/notebook_out/
+          if-no-files-found: warn
