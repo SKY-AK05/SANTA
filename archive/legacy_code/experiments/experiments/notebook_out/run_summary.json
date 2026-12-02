@@ -1,0 +1,34 @@
+{
+  "run_mode": "smoke_20",
+  "puzzles": 20,
+  "total_instructions": 7344,
+  "total_lb": 509,
+  "ratio_to_lb": 14.4283,
+  "max_cell_bytes": 8227,
+  "stages": [
+    {
+      "stage": "Stage 0: Multi-Lineage Scratch",
+      "total": 7500,
+      "saved": 0,
+      "sec": 1.07
+    },
+    {
+      "stage": "Stage 1: HiGHS MILP Union",
+      "total": 7356,
+      "saved": 144,
+      "sec": 16.51
+    },
+    {
+      "stage": "Stage 2: C++17 Value-Graph LS",
+      "total": 7345,
+      "saved": 11,
+      "sec": 21.11
+    },
+    {
+      "stage": "Stage 3: Deep Beam + Final MILP",
+      "total": 7344,
+      "saved": 1,
+      "sec": 24.41
+    }
+  ]
+}

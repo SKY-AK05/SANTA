@@ -1,0 +1,122 @@
+{
+  "run_mode": "single_1",
+  "exp_mode": "E_ONLY",
+  "has_gpp": true,
+  "has_ortools": false,
+  "total_puzzles": 1,
+  "total_lb": 30,
+  "final_ops": 332,
+  "stage_history": [
+    {
+      "stage": "Stage 0: Classic + 4 New Paradigms",
+      "total": 337,
+      "saved": 0,
+      "sec": 164.95
+    },
+    {
+      "stage": "Stage 0.4: Discovery Lab (B+C+D)",
+      "total": 337,
+      "saved": 0,
+      "sec": 0.05
+    },
+    {
+      "stage": "Stage 0.5: Target Cone Discovery",
+      "total": 337,
+      "saved": 0,
+      "sec": 0.0
+    },
+    {
+      "stage": "Stage 1: HiGHS MILP Union",
+      "total": 337,
+      "saved": 0,
+      "sec": 2.82
+    },
+    {
+      "stage": "Stage 2: Value-Graph MITM LS",
+      "total": 332,
+      "saved": 5,
+      "sec": 31.85
+    },
+    {
+      "stage": "Stage 3: Scaffold + Deep Beam + MILP",
+      "total": 332,
+      "saved": 0,
+      "sec": 53.88
+    }
+  ],
+  "family_summary": {
+    "Independent": {
+      "puzzles": 1,
+      "ops": 332,
+      "lb": 30,
+      "mean_ops": 332.0,
+      "ratio_to_lb": 11.067
+    }
+  },
+  "family_diagnostics": {
+    "Independent": {
+      "n": 1,
+      "ops": 332,
+      "lb": 30,
+      "tax": 5,
+      "uniq": 327,
+      "peak": 47,
+      "+": 110,
+      "-": 76,
+      "*": 144,
+      "/": 2,
+      "sh2": 235,
+      "s1": 92,
+      "ov": 1.000120443474582
+    }
+  },
+  "anchor_diffs": {
+    "scored_0470": {
+      "family": "Independent",
+      "exp_125k": 240,
+      "ops": 332,
+      "gap": 92,
+      "tax": 5,
+      "peak": 47,
+      "shared_pct": 71.9,
+      "div_pct": 0.6
+    }
+  },
+  "stage0_lineage_wins": {
+    "P6_AnchorCluster": 1
+  },
+  "top25_costliest_puzzles": [
+    {
+      "pid": "scored_0470",
+      "family": "Independent",
+      "ops": 332,
+      "lb": 30,
+      "ratio": 11.07,
+      "n_targets": 30,
+      "max_bits": 60
+    }
+  ],
+  "bit_width_hist": {
+    "1-12b": 58,
+    "13-24b": 87,
+    "25-36b": 50,
+    "37-48b": 50,
+    "49-60b": 82
+  },
+  "top10_bottlenecks": [
+    {
+      "pid": "scored_0470",
+      "family": "Independent",
+      "ops": 332,
+      "lb": 30,
+      "gap": 302,
+      "tax": 5,
+      "peak": 47,
+      "shared_pct": 71.9,
+      "ops_per_tgt": 10.9,
+      "diagnosis": "HIGH_TAX(5), HIGH_OPS_PER_TGT(10.9)"
+    }
+  ],
+  "stall_alerts": [],
+  "root_cause_summary": "Primary excess in Independent (302 ops = 100.0% of excess) | Avg unique ops/target=10.90 (EXP_125k~8.0) | Total tax=5 | Alerts=0"
+}

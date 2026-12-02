@@ -1,0 +1,10 @@
+{"ts": 1795896846.44, "stage": "INIT", "level": "INFO", "msg": "Mode=smoke_20 (100% From-Scratch) | Workers=4 | g++=False | CUDA=False"}
+{"ts": 1795896846.52, "stage": "DATA", "level": "INFO", "msg": "Loaded 20 puzzles | Total LB = 509"}
+{"ts": 1795896846.55, "stage": "BUILD", "level": "WARN", "msg": "g++ not found locally; using Python fallback (C++17 runs automatically on Kaggle)."}
+{"ts": 1795896846.58, "stage": "GPU", "level": "INFO", "msg": "GPU Standby (CPU C++17/Python active)"}
+{"ts": 1795896847.75, "stage": "STAGE0", "level": "INFO", "msg": "Stage 0 complete: 7,500 (14.73x LB) | avg traces/puz=3.6"}
+{"ts": 1795896864.33, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Stage 1 complete: 7,356 (-144 across 14 puzzles) in 16.51s"}
+{"ts": 1795896885.48, "stage": "STAGE2_LS", "level": "INFO", "msg": "Stage 2 complete: 7,345 (-11 across 5 puzzles) in 21.11s"}
+{"ts": 1795896909.91, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Stage 3 complete: 7,344 (-1 across 1 puzzles) in 24.41s"}
+{"ts": 1795896909.93, "stage": "VERIFY", "level": "INFO", "msg": "All 20/20 programs passed forward+reverse VM check."}
+{"ts": 1795896912.81, "stage": "EXPORT", "level": "INFO", "msg": "CERTIFIED C:\\Users\\Aakash\\Documents\\PROJECT WEB\\SANTA\\experiments\\experiments\\notebook_out\\submission.csv | 20/20 puzzles | 7,344 instructions | max_cell=8227 B"}

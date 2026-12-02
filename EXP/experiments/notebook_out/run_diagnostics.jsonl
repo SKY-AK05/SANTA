@@ -1,0 +1,57 @@
+{"ts": 1796127875.5, "stage": "INIT", "level": "INFO", "msg": "Mode=bench_100 | Exp=E_ONLY | Seed=42 | Workers=64 | g++=True | OR-Tools=True"}
+{"ts": 1796127875.63, "stage": "DATA", "level": "INFO", "msg": "Loaded 100 puzzle(s) | PIDs=['scored_0001', 'scored_0002', 'scored_0003', 'scored_0004', 'scored_0005', 'scored_0006', 'scored_0007', 'scored_0008', 'scored_0009', 'scored_0010', 'scored_0011', 'scored_0012', 'scored_0013', 'scored_0014', 'scored_0015', 'scored_0016', 'scored_0051', 'scored_0058', 'scored_0060', 'scored_0067', 'scored_0069', 'scored_0075', 'scored_0087', 'scored_0093', 'scored_0094', 'scored_0099', 'scored_0106', 'scored_0129', 'scored_0133', 'scored_0141', 'scored_0146', 'scored_0147', 'scored_0159', 'scored_0163', 'scored_0167', 'scored_0168', 'scored_0183', 'scored_0208', 'scored_0217', 'scored_0218', 'scored_0230', 'scored_0249', 'scored_0255', 'scored_0258', 'scored_0267', 'scored_0269', 'scored_0279', 'scored_0286', 'scored_0297', 'scored_0306', 'scored_0307', 'scored_0321', 'scored_0331', 'scored_0361', 'scored_0370', 'scored_0405', 'scored_0416', 'scored_0446', 'scored_0450', 'scored_0462', 'scored_0470', 'scored_0479', 'scored_0493', 'scored_0536', 'scored_0558', 'scored_0561', 'scored_0581', 'scored_0610', 'scored_0612', 'scored_0636', 'scored_0638', 'scored_0655', 'scored_0682', 'scored_0690', 'scored_0691', 'scored_0714', 'scored_0719', 'scored_0728', 'scored_0729', 'scored_0743', 'scored_0744', 'scored_0762', 'scored_0770', 'scored_0771', 'scored_0774', 'scored_0780', 'scored_0808', 'scored_0833', 'scored_0844', 'scored_0846', 'scored_0848', 'scored_0893', 'scored_0907', 'scored_0927', 'scored_0932', 'scored_0948', 'scored_0960', 'scored_0974', 'scored_0982', 'scored_0992'] | Total LB = 2,983"}
+{"ts": 1796127885.16, "stage": "BUILD", "level": "INFO", "msg": "Compiled C++17 native engine (SOLVE_FULL + BEAM_TOPK + LS) -> /home/azureuser/santa/experiments/notebook_out/santa_core"}
+{"ts": 1796127885.17, "stage": "GPU", "level": "INFO", "msg": "GPU Standby (CPU C++17/Python active)"}
+{"ts": 1796127885.46, "stage": "POS_CTRL", "level": "INFO", "msg": "PC1 PASS: Planted target synthesized in 12 ops (threshold <= 12, NAF=20)"}
+{"ts": 1796127885.52, "stage": "POS_CTRL", "level": "INFO", "msg": "PC_MITM PASS: Joint backward MITM {3,5}->{21,35} solved in 4 ops (threshold <= 4)"}
+{"ts": 1796129029.68, "stage": "STAGE0", "level": "INFO", "msg": "Progress 10/100 | running_ops=1,977 | elapsed=1144.2s"}
+{"ts": 1796129120.01, "stage": "STAGE0", "level": "INFO", "msg": "Progress 20/100 | running_ops=5,087 | elapsed=1234.5s"}
+{"ts": 1796129156.29, "stage": "STAGE0", "level": "INFO", "msg": "Progress 30/100 | running_ops=8,222 | elapsed=1270.8s"}
+{"ts": 1796129192.76, "stage": "STAGE0", "level": "INFO", "msg": "Progress 40/100 | running_ops=11,491 | elapsed=1307.2s"}
+{"ts": 1796129256.68, "stage": "STAGE0", "level": "INFO", "msg": "Progress 50/100 | running_ops=14,545 | elapsed=1371.2s"}
+{"ts": 1796129390.53, "stage": "STAGE0", "level": "INFO", "msg": "Progress 60/100 | running_ops=17,219 | elapsed=1505.0s"}
+{"ts": 1796129763.44, "stage": "STAGE0", "level": "INFO", "msg": "Progress 70/100 | running_ops=19,764 | elapsed=1877.9s"}
+{"ts": 1796129853.98, "stage": "STAGE0", "level": "INFO", "msg": "Progress 80/100 | running_ops=23,075 | elapsed=1968.5s"}
+{"ts": 1796129898.44, "stage": "STAGE0", "level": "INFO", "msg": "Progress 90/100 | running_ops=26,277 | elapsed=2012.9s"}
+{"ts": 1796129919.44, "stage": "STAGE0", "level": "INFO", "msg": "Progress 100/100 | running_ops=28,440 | elapsed=2033.9s"}
+{"ts": 1796129919.77, "stage": "STAGE0", "level": "INFO", "msg": "Stage 0 complete: 28,440 (9.53x LB) in 2034.24s | avg traces/puz=80.0"}
+{"ts": 1796129920.41, "stage": "STAGE0_4", "level": "INFO", "msg": "Stage 0.4 complete: 28,440 (-0) in 0.56s | direct wins={} | avg traces/puz=80.0"}
+{"ts": 1796129920.45, "stage": "STAGE0_5", "level": "INFO", "msg": "Stage 0.5 complete: 28,440 (-0 across 0 puzzles) in 0.0s | avg traces/puz=80.0"}
+{"ts": 1796129920.47, "stage": "POS_CTRL", "level": "INFO", "msg": "PC2 PASS: MILP cross-trace union compressed to 6 ops (threshold <= 6)"}
+{"ts": 1796129934.7, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Progress 10/100 | saved=-9 (4 wins) | elapsed=14.2s"}
+{"ts": 1796129939.62, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Progress 20/100 | saved=-12 (6 wins) | elapsed=19.1s"}
+{"ts": 1796129950.47, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Progress 30/100 | saved=-33 (11 wins) | elapsed=30.0s"}
+{"ts": 1796129957.56, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Progress 40/100 | saved=-51 (15 wins) | elapsed=37.1s"}
+{"ts": 1796129961.91, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Progress 50/100 | saved=-60 (19 wins) | elapsed=41.4s"}
+{"ts": 1796129965.63, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Progress 60/100 | saved=-72 (21 wins) | elapsed=45.2s"}
+{"ts": 1796129983.83, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Progress 70/100 | saved=-91 (25 wins) | elapsed=63.4s"}
+{"ts": 1796130002.9, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Progress 80/100 | saved=-99 (26 wins) | elapsed=82.4s"}
+{"ts": 1796130008.6, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Progress 90/100 | saved=-108 (28 wins) | elapsed=88.1s"}
+{"ts": 1796130026.44, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Progress 100/100 | saved=-139 (34 wins) | elapsed=106.0s"}
+{"ts": 1796130026.44, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Stage 1 complete: 28,301 (-139 across 34 puzzles) in 105.97s"}
+{"ts": 1796130026.48, "stage": "POS_CTRL", "level": "INFO", "msg": "PC3 PASS: LS compressed planted 10-op DAG to 5 ops (threshold <= 7)"}
+{"ts": 1796130027.86, "stage": "STAGE2_LS", "level": "INFO", "msg": "Progress 10/100 | saved=-0 (0 wins) | elapsed=1.4s"}
+{"ts": 1796130027.93, "stage": "STAGE2_LS", "level": "INFO", "msg": "Progress 20/100 | saved=-0 (0 wins) | elapsed=1.4s"}
+{"ts": 1796130027.99, "stage": "STAGE2_LS", "level": "INFO", "msg": "Progress 30/100 | saved=-0 (0 wins) | elapsed=1.5s"}
+{"ts": 1796130028.14, "stage": "STAGE2_LS", "level": "INFO", "msg": "Progress 40/100 | saved=-0 (0 wins) | elapsed=1.7s"}
+{"ts": 1796130028.16, "stage": "STAGE2_LS", "level": "INFO", "msg": "Progress 50/100 | saved=-1 (1 wins) | elapsed=1.7s"}
+{"ts": 1796130028.17, "stage": "STAGE2_LS", "level": "INFO", "msg": "Progress 60/100 | saved=-2 (2 wins) | elapsed=1.7s"}
+{"ts": 1796130028.18, "stage": "STAGE2_LS", "level": "INFO", "msg": "Progress 70/100 | saved=-9 (4 wins) | elapsed=1.7s"}
+{"ts": 1796130028.32, "stage": "STAGE2_LS", "level": "INFO", "msg": "Progress 80/100 | saved=-12 (6 wins) | elapsed=1.8s"}
+{"ts": 1796130028.39, "stage": "STAGE2_LS", "level": "INFO", "msg": "Progress 90/100 | saved=-16 (8 wins) | elapsed=1.9s"}
+{"ts": 1796130028.63, "stage": "STAGE2_LS", "level": "INFO", "msg": "Progress 100/100 | saved=-43 (17 wins) | elapsed=2.2s"}
+{"ts": 1796130028.77, "stage": "STAGE2_LS", "level": "INFO", "msg": "Stage 2 complete: 28,258 (-43 across 17 puzzles) in 2.29s"}
+{"ts": 1796130187.76, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Progress 10/100 | saved=-61 (3 wins) | elapsed=159.0s"}
+{"ts": 1796130200.15, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Progress 20/100 | saved=-62 (4 wins) | elapsed=171.3s"}
+{"ts": 1796130206.2, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Progress 30/100 | saved=-63 (5 wins) | elapsed=177.4s"}
+{"ts": 1796130211.93, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Progress 40/100 | saved=-63 (5 wins) | elapsed=183.1s"}
+{"ts": 1796130218.34, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Progress 50/100 | saved=-64 (6 wins) | elapsed=189.5s"}
+{"ts": 1796130227.44, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Progress 60/100 | saved=-64 (6 wins) | elapsed=198.6s"}
+{"ts": 1796130248.37, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Progress 70/100 | saved=-66 (7 wins) | elapsed=219.6s"}
+{"ts": 1796130258.5, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Progress 80/100 | saved=-83 (10 wins) | elapsed=229.7s"}
+{"ts": 1796130264.08, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Progress 90/100 | saved=-120 (17 wins) | elapsed=235.3s"}
+{"ts": 1796130267.79, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Progress 100/100 | saved=-145 (26 wins) | elapsed=239.0s"}
+{"ts": 1796130268.07, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Stage 3 complete: 28,113 (-145 across 26 puzzles) in 239.26s"}
+{"ts": 1796130268.11, "stage": "VERIFY", "level": "INFO", "msg": "All 100/100 programs passed forward+reverse VM check."}
+{"ts": 1796130268.15, "stage": "EXPORT", "level": "INFO", "msg": "Wrote 100 rows to /home/azureuser/santa/experiments/notebook_out/submission.csv and submission.csv"}
+{"ts": 1796130270.75, "stage": "ANALYSIS", "level": "INFO", "msg": "Saved diagnostic report -> /home/azureuser/santa/experiments/notebook_out/analysis_report.json"}

@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 repro_test_*/
+*.exe
+experiments/notebook_out/santa_core*
+experiments/proto_test/_chk_*
+experiments/proto_test/extracted_core*
+QuotaUsage_*.xlsx

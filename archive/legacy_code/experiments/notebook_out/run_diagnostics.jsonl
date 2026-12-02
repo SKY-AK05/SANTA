@@ -1,0 +1,17 @@
+{"ts": 1796068756.75, "stage": "INIT", "level": "INFO", "msg": "Mode=smoke_20 | Exp=E_ONLY | Seed=42 | Workers=8 | g++=True | OR-Tools=False"}
+{"ts": 1796068756.81, "stage": "DATA", "level": "INFO", "msg": "Loaded 20 puzzle(s) | PIDs=['scored_0001', 'scored_0002', 'scored_0003', 'scored_0004', 'scored_0005', 'scored_0006', 'scored_0007', 'scored_0008', 'scored_0009', 'scored_0010', 'scored_0011', 'scored_0012', 'scored_0013', 'scored_0014', 'scored_0015', 'scored_0016', 'scored_0017', 'scored_0018', 'scored_0019', 'scored_0020'] | Total LB = 509"}
+{"ts": 1796068768.14, "stage": "BUILD", "level": "INFO", "msg": "Compiled C++17 native engine (SOLVE_FULL + BEAM_TOPK + LS) -> C:\\Users\\Aakash\\Documents\\PROJECT WEB\\SANTA\\experiments\\notebook_out\\santa_core"}
+{"ts": 1796068768.14, "stage": "GPU", "level": "INFO", "msg": "GPU Standby (CPU C++17/Python active)"}
+{"ts": 1796068768.16, "stage": "POS_CTRL", "level": "INFO", "msg": "PC1 PASS: Planted target synthesized in 12 ops (threshold <= 12, NAF=20)"}
+{"ts": 1796068768.17, "stage": "POS_CTRL", "level": "INFO", "msg": "PC_MITM PASS: Joint backward MITM {3,5}->{21,35} solved in 4 ops (threshold <= 4)"}
+{"ts": 1796069179.29, "stage": "STAGE0", "level": "INFO", "msg": "Stage 0 complete: 4,534 (8.91x LB) in 411.12s | avg traces/puz=70.2"}
+{"ts": 1796069247.33, "stage": "STAGE0_4", "level": "INFO", "msg": "Stage 0.4 complete: 4,534 (-0) in 68.03s | direct wins={} | avg traces/puz=97.8"}
+{"ts": 1796069253.46, "stage": "STAGE0_5", "level": "INFO", "msg": "Stage 0.5 complete: 4,534 (-0 across 0 puzzles) in 6.14s | avg traces/puz=250.7"}
+{"ts": 1796069253.47, "stage": "POS_CTRL", "level": "INFO", "msg": "PC2 PASS: MILP cross-trace union compressed to 6 ops (threshold <= 6)"}
+{"ts": 1796069313.81, "stage": "STAGE1_MILP", "level": "WARN", "msg": "Hit Stage 1 soft time budget"}
+{"ts": 1796069313.82, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Stage 1 complete: 4,514 (-20 across 2 puzzles) in 60.35s"}
+{"ts": 1796069318.0, "stage": "POS_CTRL", "level": "INFO", "msg": "PC3 PASS: LS compressed planted 10-op DAG to 5 ops (threshold <= 7)"}
+{"ts": 1796069320.12, "stage": "STAGE2_LS", "level": "INFO", "msg": "Stage 2 complete: 4,423 (-91 across 10 puzzles) in 2.12s"}
+{"ts": 1796069381.47, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Stage 3 complete: 4,386 (-37 across 8 puzzles) in 61.35s"}
+{"ts": 1796069381.48, "stage": "VERIFY", "level": "INFO", "msg": "All 20/20 programs passed forward+reverse VM check."}
+{"ts": 1796069381.48, "stage": "EXPORT", "level": "INFO", "msg": "Wrote 20 rows to C:\\Users\\Aakash\\Documents\\PROJECT WEB\\SANTA\\experiments\\notebook_out\\submission.csv and submission.csv"}

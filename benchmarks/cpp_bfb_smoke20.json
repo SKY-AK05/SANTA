@@ -1,0 +1,67 @@
+{
+  "run_mode": "smoke_20",
+  "exp_mode": "E_ONLY",
+  "has_gpp": true,
+  "has_ortools": false,
+  "stage_history": [
+    {
+      "stage": "Stage 0: Classic + 4 New Paradigms",
+      "total": 4565,
+      "saved": 0,
+      "sec": 406.65
+    },
+    {
+      "stage": "Stage 0.4: Discovery Lab (B+C+D)",
+      "total": 4565,
+      "saved": 0,
+      "sec": 69.36
+    },
+    {
+      "stage": "Stage 0.5: Target Cone Discovery",
+      "total": 4565,
+      "saved": 0,
+      "sec": 7.05
+    },
+    {
+      "stage": "Stage 1: HiGHS MILP Union",
+      "total": 4564,
+      "saved": 1,
+      "sec": 63.14
+    },
+    {
+      "stage": "Stage 2: Value-Graph MITM LS",
+      "total": 4429,
+      "saved": 135,
+      "sec": 2.33
+    },
+    {
+      "stage": "Stage 3: Scaffold + Deep Beam + MILP",
+      "total": 4422,
+      "saved": 7,
+      "sec": 55.52
+    }
+  ],
+  "stage0_ops": 4565,
+  "final_ops": 4422,
+  "total_recompute_tax": 0,
+  "total_unique_dag_nodes": 4422,
+  "unique_trace_pool_total": 9203,
+  "family_ops": {
+    "Independent": 2104,
+    "Mixed": 582,
+    "Shared": 1616,
+    "Multiplicative": 120
+  },
+  "family_cnt": {
+    "Independent": 8,
+    "Mixed": 2,
+    "Shared": 7,
+    "Multiplicative": 3
+  },
+  "family_tax": {
+    "Independent": 0,
+    "Mixed": 0,
+    "Shared": 0,
+    "Multiplicative": 0
+  }
+}

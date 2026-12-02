@@ -1,0 +1,19 @@
+{"ts": 1796175154.07, "stage": "INIT", "level": "INFO", "msg": "Mode=single_1 | Exp=E_ONLY | Seed=42 | Workers=1 | g++=True | OR-Tools=False"}
+{"ts": 1796175154.39, "stage": "DATA", "level": "INFO", "msg": "Loaded 1 puzzle(s) | PIDs=['scored_0470'] | Total LB = 30"}
+{"ts": 1796175196.03, "stage": "BUILD", "level": "INFO", "msg": "Compiled C++17 native engine (SOLVE_FULL + BEAM_TOPK + LS) -> C:\\Users\\Aakash\\Documents\\PROJECT WEB\\SANTA\\experiments\\notebook_out\\santa_core"}
+{"ts": 1796175207.92, "stage": "BUILD", "level": "INFO", "msg": "Compiled C++17 v10 co-solver -> C:\\Users\\Aakash\\Documents\\PROJECT WEB\\SANTA\\experiments\\notebook_out\\santa_core_v10"}
+{"ts": 1796175207.92, "stage": "GPU", "level": "INFO", "msg": "GPU Standby (CPU C++17/Python active)"}
+{"ts": 1796175208.21, "stage": "PREFLIGHT", "level": "INFO", "msg": "All C++17 IPC checks PASSED (santa_core + santa_core_v10)"}
+{"ts": 1796175208.22, "stage": "POS_CTRL", "level": "INFO", "msg": "PC1 PASS: Planted target synthesized in 12 ops (threshold <= 12, NAF=20)"}
+{"ts": 1796175208.24, "stage": "POS_CTRL", "level": "INFO", "msg": "PC_MITM PASS: Joint backward MITM {3,5}->{21,35} solved in 4 ops (threshold <= 4)"}
+{"ts": 1796175373.2, "stage": "STAGE0", "level": "INFO", "msg": "Stage 0 complete: 337 (11.23x LB) in 164.95s | avg traces/puz=80.0"}
+{"ts": 1796175373.25, "stage": "STAGE0_4", "level": "INFO", "msg": "Stage 0.4 complete: 337 (-0) in 0.05s | direct wins={} | avg traces/puz=80.0"}
+{"ts": 1796175373.25, "stage": "STAGE0_5", "level": "INFO", "msg": "Stage 0.5 complete: 337 (-0 across 0 puzzles) in 0.0s | avg traces/puz=80.0"}
+{"ts": 1796175373.33, "stage": "POS_CTRL", "level": "INFO", "msg": "PC2 PASS: MILP cross-trace union compressed to 6 ops (threshold <= 6)"}
+{"ts": 1796175376.16, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Stage 1 complete: 337 (-0 across 0 puzzles) in 2.82s"}
+{"ts": 1796175376.18, "stage": "POS_CTRL", "level": "INFO", "msg": "PC3 PASS: LS compressed planted 10-op DAG to 5 ops (threshold <= 7)"}
+{"ts": 1796175408.03, "stage": "STAGE2_LS", "level": "INFO", "msg": "Stage 2 complete: 332 (-5 across 1 puzzles) in 31.85s"}
+{"ts": 1796175461.91, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Stage 3 complete: 332 (-0 across 0 puzzles) in 53.88s"}
+{"ts": 1796175461.91, "stage": "VERIFY", "level": "INFO", "msg": "All 1/1 programs passed forward+reverse VM check."}
+{"ts": 1796175461.92, "stage": "EXPORT", "level": "INFO", "msg": "Wrote 1 rows to C:\\Users\\Aakash\\Documents\\PROJECT WEB\\SANTA\\experiments\\notebook_out\\submission.csv and submission.csv"}
+{"ts": 1796175462.34, "stage": "ANALYSIS", "level": "INFO", "msg": "Saved diagnostic report -> C:\\Users\\Aakash\\Documents\\PROJECT WEB\\SANTA\\experiments\\notebook_out\\analysis_report.json"}

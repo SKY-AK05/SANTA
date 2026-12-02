@@ -1,0 +1,15 @@
+{"ts": 1795902323.45, "stage": "INIT", "level": "INFO", "msg": "Mode=full_1000 (100% From-Scratch) | Workers=4 | g++=True | CUDA=False"}
+{"ts": 1795902323.6, "stage": "DATA", "level": "INFO", "msg": "Loaded 1000 puzzles | Total LB = 26,898"}
+{"ts": 1795902330.94, "stage": "BUILD", "level": "INFO", "msg": "Compiled C++17 native engine (SOLVE_FULL + BEAM_TOPK + LS) -> /kaggle/working/santa_core"}
+{"ts": 1795902330.95, "stage": "GPU", "level": "INFO", "msg": "GPU Standby (CPU C++17/Python active)"}
+{"ts": 1795902331.24, "stage": "POS_CTRL", "level": "INFO", "msg": "PC1 PASS: Planted target synthesized in 12 ops (threshold <= 12, NAF=20)"}
+{"ts": 1795907821.36, "stage": "STAGE0", "level": "INFO", "msg": "Stage 0 complete: 189,561 (7.05x LB) in 5490.11s | avg traces/puz=223.3"}
+{"ts": 1795907821.47, "stage": "POS_CTRL", "level": "INFO", "msg": "PC2 PASS: MILP cross-trace union compressed to 6 ops (threshold <= 6)"}
+{"ts": 1795910225.69, "stage": "STAGE1_MILP", "level": "WARN", "msg": "Hit Stage 1 soft time budget"}
+{"ts": 1795910225.69, "stage": "STAGE1_MILP", "level": "INFO", "msg": "Stage 1 complete: 189,506 (-55 across 12 puzzles) in 2404.22s"}
+{"ts": 1795910225.76, "stage": "POS_CTRL", "level": "INFO", "msg": "PC3 PASS: LS compressed planted 10-op DAG to 5 ops (threshold <= 7)"}
+{"ts": 1795912282.74, "stage": "STAGE2_LS", "level": "INFO", "msg": "Stage 2 complete: 188,149 (-1357 across 412 puzzles) in 2056.98s"}
+{"ts": 1795917685.21, "stage": "STAGE3_FINAL", "level": "WARN", "msg": "Hit Stage 3 soft time budget"}
+{"ts": 1795917685.21, "stage": "STAGE3_FINAL", "level": "INFO", "msg": "Stage 3 complete: 187,408 (-741 across 153 puzzles) in 5402.3s"}
+{"ts": 1795917685.59, "stage": "VERIFY", "level": "INFO", "msg": "All 1000/1000 programs passed forward+reverse VM check."}
+{"ts": 1795917691.07, "stage": "EXPORT", "level": "INFO", "msg": "CERTIFIED /kaggle/working/submission.csv | 1000/1000 puzzles | 187,408 instructions | max_cell=6391 B"}

@@ -1,0 +1,15 @@
+{
+  "run_mode": "smoke_20",
+  "exp_mode": "E_ONLY",
+  "stage0_ops": 3882,
+  "final_ops": 3814,
+  "total_recompute_tax": 5,
+  "total_unique_dag_nodes": 3809,
+  "family_ops": {
+    "Independent": 1990,
+    "Mixed": 499,
+    "Shared": 1216,
+    "Multiplicative": 109
+  },
+  "note": "Run 1 of task-1371 (1083.6s on 4 Windows workers)"
+}

@@ -1,0 +1,34 @@
+{
+  "run_mode": "full_1000",
+  "puzzles": 1000,
+  "total_instructions": 187408,
+  "total_lb": 26898,
+  "ratio_to_lb": 6.9674,
+  "max_cell_bytes": 6391,
+  "stages": [
+    {
+      "stage": "Stage 0: Multi-Lineage Scratch",
+      "total": 189561,
+      "saved": 0,
+      "sec": 5490.11
+    },
+    {
+      "stage": "Stage 1: HiGHS MILP Union",
+      "total": 189506,
+      "saved": 55,
+      "sec": 2404.22
+    },
+    {
+      "stage": "Stage 2: Value-Graph MITM LS",
+      "total": 188149,
+      "saved": 1357,
+      "sec": 2056.98
+    },
+    {
+      "stage": "Stage 3: Scaffold + Deep Beam + MILP",
+      "total": 187408,
+      "saved": 741,
+      "sec": 5402.3
+    }
+  ]
+}

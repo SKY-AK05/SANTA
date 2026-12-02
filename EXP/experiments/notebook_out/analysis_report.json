@@ -1,0 +1,385 @@
+{
+  "run_mode": "bench_100",
+  "exp_mode": "E_ONLY",
+  "has_gpp": true,
+  "has_ortools": true,
+  "total_puzzles": 100,
+  "total_lb": 2983,
+  "final_ops": 28113,
+  "stage_history": [
+    {
+      "stage": "Stage 0: Classic + 4 New Paradigms",
+      "total": 28440,
+      "saved": 0,
+      "sec": 2034.24
+    },
+    {
+      "stage": "Stage 0.4: Discovery Lab (B+C+D)",
+      "total": 28440,
+      "saved": 0,
+      "sec": 0.56
+    },
+    {
+      "stage": "Stage 0.5: Target Cone Discovery",
+      "total": 28440,
+      "saved": 0,
+      "sec": 0.0
+    },
+    {
+      "stage": "Stage 1: HiGHS MILP Union",
+      "total": 28301,
+      "saved": 139,
+      "sec": 105.97
+    },
+    {
+      "stage": "Stage 2: Value-Graph MITM LS",
+      "total": 28258,
+      "saved": 43,
+      "sec": 2.29
+    },
+    {
+      "stage": "Stage 3: Scaffold + Deep Beam + MILP",
+      "total": 28113,
+      "saved": 145,
+      "sec": 239.26
+    }
+  ],
+  "family_summary": {
+    "Independent": {
+      "puzzles": 59,
+      "ops": 20202,
+      "lb": 1769,
+      "mean_ops": 342.41,
+      "ratio_to_lb": 11.42
+    },
+    "Mixed": {
+      "puzzles": 9,
+      "ops": 2826,
+      "lb": 279,
+      "mean_ops": 314.0,
+      "ratio_to_lb": 10.129
+    },
+    "Shared": {
+      "puzzles": 17,
+      "ops": 3138,
+      "lb": 515,
+      "mean_ops": 184.59,
+      "ratio_to_lb": 6.093
+    },
+    "Multiplicative": {
+      "puzzles": 15,
+      "ops": 1947,
+      "lb": 420,
+      "mean_ops": 129.8,
+      "ratio_to_lb": 4.636
+    }
+  },
+  "family_diagnostics": {
+    "Independent": {
+      "n": 59,
+      "ops": 20202,
+      "lb": 1769,
+      "tax": 37,
+      "uniq": 20165,
+      "peak": 2446,
+      "+": 6236,
+      "-": 5409,
+      "*": 8467,
+      "/": 90,
+      "sh2": 5100,
+      "s1": 15065,
+      "ov": 59.41928609294622
+    },
+    "Mixed": {
+      "n": 9,
+      "ops": 2826,
+      "lb": 279,
+      "tax": 0,
+      "uniq": 2826,
+      "peak": 402,
+      "+": 846,
+      "-": 725,
+      "*": 1239,
+      "/": 16,
+      "sh2": 835,
+      "s1": 1991,
+      "ov": 9.000000000000004
+    },
+    "Shared": {
+      "n": 17,
+      "ops": 3138,
+      "lb": 515,
+      "tax": 1,
+      "uniq": 3137,
+      "peak": 755,
+      "+": 1073,
+      "-": 749,
+      "*": 1203,
+      "/": 113,
+      "sh2": 1980,
+      "s1": 1157,
+      "ov": 17.000005178820388
+    },
+    "Multiplicative": {
+      "n": 15,
+      "ops": 1947,
+      "lb": 420,
+      "tax": 0,
+      "uniq": 1946,
+      "peak": 542,
+      "+": 732,
+      "-": 487,
+      "*": 661,
+      "/": 67,
+      "sh2": 1215,
+      "s1": 731,
+      "ov": 15.000000107931784
+    }
+  },
+  "anchor_diffs": {
+    "scored_0470": {
+      "family": "Independent",
+      "exp_125k": 240,
+      "ops": 352,
+      "gap": 112,
+      "tax": 0,
+      "peak": 38,
+      "shared_pct": 19.6,
+      "div_pct": 0.3
+    }
+  },
+  "stage0_lineage_wins": {
+    "BackwardFactorBeam_Cpp": 61,
+    "Cpp_Beam_clean_asc": 22,
+    "Cpp_Beam_clean_gcd": 15,
+    "P3_Evolutionary_DAG": 1,
+    "P1_CP_SAT_MCM": 1
+  },
+  "top25_costliest_puzzles": [
+    {
+      "pid": "scored_0183",
+      "family": "Independent",
+      "ops": 398,
+      "lb": 32,
+      "ratio": 12.44,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0218",
+      "family": "Independent",
+      "ops": 394,
+      "lb": 32,
+      "ratio": 12.31,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0729",
+      "family": "Independent",
+      "ops": 392,
+      "lb": 32,
+      "ratio": 12.25,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0982",
+      "family": "Independent",
+      "ops": 385,
+      "lb": 31,
+      "ratio": 12.42,
+      "n_targets": 31,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0269",
+      "family": "Independent",
+      "ops": 383,
+      "lb": 32,
+      "ratio": 11.97,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0069",
+      "family": "Independent",
+      "ops": 382,
+      "lb": 32,
+      "ratio": 11.94,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0051",
+      "family": "Independent",
+      "ops": 380,
+      "lb": 32,
+      "ratio": 11.88,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0129",
+      "family": "Independent",
+      "ops": 379,
+      "lb": 32,
+      "ratio": 11.84,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0405",
+      "family": "Independent",
+      "ops": 378,
+      "lb": 31,
+      "ratio": 12.19,
+      "n_targets": 31,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0774",
+      "family": "Independent",
+      "ops": 378,
+      "lb": 32,
+      "ratio": 11.81,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0744",
+      "family": "Independent",
+      "ops": 377,
+      "lb": 32,
+      "ratio": 11.78,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0258",
+      "family": "Independent",
+      "ops": 376,
+      "lb": 31,
+      "ratio": 12.13,
+      "n_targets": 31,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0762",
+      "family": "Independent",
+      "ops": 374,
+      "lb": 31,
+      "ratio": 12.06,
+      "n_targets": 31,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0255",
+      "family": "Independent",
+      "ops": 372,
+      "lb": 32,
+      "ratio": 11.62,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0450",
+      "family": "Independent",
+      "ops": 371,
+      "lb": 32,
+      "ratio": 11.59,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0682",
+      "family": "Independent",
+      "ops": 370,
+      "lb": 31,
+      "ratio": 11.94,
+      "n_targets": 31,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0321",
+      "family": "Independent",
+      "ops": 369,
+      "lb": 32,
+      "ratio": 11.53,
+      "n_targets": 32,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0610",
+      "family": "Independent",
+      "ops": 368,
+      "lb": 31,
+      "ratio": 11.87,
+      "n_targets": 31,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0638",
+      "family": "Independent",
+      "ops": 368,
+      "lb": 31,
+      "ratio": 11.87,
+      "n_targets": 31,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0168",
+      "family": "Independent",
+      "ops": 364,
+      "lb": 31,
+      "ratio": 11.74,
+      "n_targets": 31,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0370",
+      "family": "Independent",
+      "ops": 364,
+      "lb": 31,
+      "ratio": 11.74,
+      "n_targets": 31,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0067",
+      "family": "Independent",
+      "ops": 363,
+      "lb": 30,
+      "ratio": 12.1,
+      "n_targets": 30,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0690",
+      "family": "Independent",
+      "ops": 362,
+      "lb": 30,
+      "ratio": 12.07,
+      "n_targets": 30,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0146",
+      "family": "Independent",
+      "ops": 360,
+      "lb": 30,
+      "ratio": 12.0,
+      "n_targets": 30,
+      "max_bits": 60
+    },
+    {
+      "pid": "scored_0780",
+      "family": "Independent",
+      "ops": 359,
+      "lb": 30,
+      "ratio": 11.97,
+      "n_targets": 30,
+      "max_bits": 60
+    }
+  ]
+}
